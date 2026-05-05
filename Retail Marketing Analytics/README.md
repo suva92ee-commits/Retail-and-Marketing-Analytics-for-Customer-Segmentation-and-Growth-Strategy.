@@ -200,8 +200,8 @@ This project is licensed under the **MIT License** — feel free to use, modify,
 ## 🙋‍♂️ Author
 
 **Your Name**
-- GitHub: [@your-username](https://github.com/your-username)
-- LinkedIn: [your-profile](https://linkedin.com/in/your-profile)
+- GitHub: Suvadeep Mallik
+- LinkedIn: www.linkedin.com/in/suvadeep-mallik96
 
 ---
 
