@@ -5,7 +5,8 @@ Customer Segmentation and Growth Strategy
 ![Status](https://img.shields.io/badge/Status-Complete-brightgreen)
 ![ML](https://img.shields.io/badge/ML-K--Means%20Clustering-orange)
 ---
-📌 Overview
+📌 Overview-
+
 This end-to-end data science project analyses retail customer data to:
 Segment customers into distinct behavioural groups using K-Means clustering
 Visualise patterns through professional EDA and cluster charts
